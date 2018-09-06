@@ -3,7 +3,7 @@
 ```
 void main() 
 {
-  var array=['Siddhant','Mayur','Prasad'];
+  var array=['Apple','Orange','Mango'];
 
   for(var i=0;i<array.length;i++)
   {
@@ -17,7 +17,7 @@ void main()
 ```
 void main() 
 {
-  var array=['Siddhant','Mayur','Prasad'];
+  var array=['Apple','Orange','Mango'];
   
   for(var name in array)
   {
