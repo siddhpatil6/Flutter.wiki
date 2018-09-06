@@ -75,3 +75,24 @@ void main() {
 
 }
 ```
+
+# Switch Loop
+
+```
+
+void main() {
+	switch('blue')
+  {
+     case 'Yellow':
+      print('Its Green');
+      break;
+    case 'yellow':
+      print('Its Yellow');
+      break;
+     default:
+            print('Its nothing');
+      break;   
+  }
+}
+
+```
