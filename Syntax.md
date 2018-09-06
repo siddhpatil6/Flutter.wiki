@@ -11,3 +11,19 @@ void main()
 
 }
 ```
+
+# If Loop
+```
+void main() 
+{
+  var isAccess=false;
+  if(isAccess)
+  {
+    print("You have access");
+  }
+  else
+  {
+    print("You dont have access");
+  }
+}
+```
