@@ -66,10 +66,12 @@ void main() {
 void main() {
   var list=['Apple','Orange','Mango'];
   var i=0;
-	do 
+  
+  do 
   {
      print('value of name is ${list[i]}');  
      i++;
   }while(list.length>i);
+
 }
 ```
