@@ -43,3 +43,18 @@ void main()
   }
 }
 ```
+
+# While Loop
+
+```
+void main() {
+  var list=['Apple','Orange','Mango'];
+  var i=0;
+	while(list.length>i)
+  {
+     print('value of name is ${list[i]}');  
+     i++;
+  }
+}
+
+```
