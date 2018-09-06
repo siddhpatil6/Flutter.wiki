@@ -1,9 +1,11 @@
 # For loop 
 
 ```
-void main() {
+void main() 
+{
   var array=['Siddhant','Mayur','Prasad'];
-	for(int i=0;i<array.length;i++)
+
+  for(var i=0;i<array.length;i++)
   {
     print("Name value is ${array[i]}");
   }
