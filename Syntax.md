@@ -1,4 +1,17 @@
-# For Loop in Array
+# For loop 
+
+```
+void main() {
+  var array=['Siddhant','Mayur','Prasad'];
+	for(int i=0;i<array.length;i++)
+  {
+    print("Name value is ${array[i]}");
+  }
+}
+```
+
+# For in Loop in Array
+
 ```
 void main() 
 {
@@ -13,6 +26,7 @@ void main()
 ```
 
 # If Loop
+
 ```
 void main() 
 {
