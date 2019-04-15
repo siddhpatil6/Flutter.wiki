@@ -65,31 +65,3 @@ Widget getDynamicListView()
   return listView;
 }
 ```
-
-```
-Widget getListView()
-{
-  var listView=ListView(children: <Widget>[
-    ListTile(
-      leading: Icon(Icons.landscape),
-      title: Text("Lanscape"),
-      subtitle: Text("Buatiful View"),
-      trailing: Icon(Icons.wb_sunny),
-      onTap: (){
-        debugPrint("Landscape Printied");
-
-      },
-    ),
-    ListTile(
-      leading: Icon(Icons.landscape),
-      title: Text("Portrait"),
-      subtitle: Text("Buatiful View"),
-      trailing: Icon(Icons.wb_sunny),
-      onTap:() {
-        debugPrint("Potrait Clicled");
-      },
-    )
-  ],);
-  return listView;
-}
-```
