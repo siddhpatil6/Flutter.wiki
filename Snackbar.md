@@ -19,7 +19,9 @@ void main()
 
     ));
 }
+```
 
+```
 void showSnackbar(BuildContext context,String item)
 {
   var snackBar=SnackBar(
@@ -31,12 +33,17 @@ void showSnackbar(BuildContext context,String item)
   );
   Scaffold.of(context).showSnackBar(snackBar);
 }
+```
 
+```
 List<String> getListElements()
 {
   var items=List<String>.generate(10, (counter)=>"Item $counter");
   return items;
 }
+```
+
+```
 Widget getDynamicListView()
 {
   var listItems=getListElements();
@@ -57,7 +64,9 @@ Widget getDynamicListView()
 
   return listView;
 }
+```
 
+```
 Widget getListView()
 {
   var listView=ListView(children: <Widget>[
